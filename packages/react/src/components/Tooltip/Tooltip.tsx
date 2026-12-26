@@ -186,7 +186,7 @@ const Tooltip: TooltipComponent = React.forwardRef(
             childProps?.[functionName](evt);
           }
           if (functionName === 'onClick') {
-            triggerProps[functionName](evt);
+            triggerProps.onClick();
           }
         };
       });
